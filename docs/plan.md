@@ -14,7 +14,7 @@ canonical; no hosted issue or PR link has been invented.
 
 | ID | Brief / UX | Status / current role | Branch / dependencies | Estimate | Approval / PR / merge / actuals |
 | --- | --- | --- | --- | --- | --- |
-| S1-001 | [brief](tasks/S1-001-planning.md) / [UX](ux/expense-entry.md) | blocked / director (publication authorization) | docs/s1-001-planning; setup/planning human review required | 2h | Approved in conversation 2026-12-22; reviewed local commit 37f5e8a8a1f91dd83f895c3874f3e3a043802144; push rejected; no PR/merge; actual unknown |
+| S1-001 | [brief](tasks/S1-001-planning.md) / [UX](ux/expense-entry.md) | review / merger (publication authorized) | docs/s1-001-planning; setup/planning human review required | 2h | Approved in conversation 2026-12-22; reviewed local commit 37f5e8a8a1f91dd83f895c3874f3e3a043802144; push rejected; no PR/merge; actual unknown |
 | S1-002 | [brief](tasks/S1-002-expense-api.md) / [UX](ux/expense-entry.md) | blocked / director | feat/s1-002-expense-api; human merge of workflow setup/planning required | 6h | Approved; no implementation/PR/merge; actual unknown |
 | S1-003 | [brief](tasks/S1-003-expense-screen.md) / [UX](ux/expense-entry.md) | approved / director | feat/s1-003-expense-screen; human merge S1-002 | 4h | Approved; not started; actual unknown |
 | S1-004 | [brief](tasks/S1-004-local-deployment.md) / [UX](ux/expense-entry.md) | approved / director | feat/s1-004-local-deployment; human merges S1-002/S1-003 | 4h | Approved; not started; actual unknown |
@@ -64,3 +64,9 @@ Tracking rules: [tracking](agents/tracking.md). Estimates: [estimates](estimates
   was not established. No push or PR occurred; no workaround attempted. Owner: human;
   required resolution: explicitly authorize this branch publication/PR, then perform the
   prerequisite human merge. S1-002 remains blocked; no task closed.
+
+- Publication authorization resolved: after the director explicitly asked to push
+  docs/s1-001-planning to the public cbxiii/bbbudget repository and open a PR, the human
+  answered “yes”. This authorizes that branch publication and PR only; human-only merges
+  and the S1-002 prerequisite remain unchanged. Director handed the ledger update and
+  reviewed branch to merger to commit, push and open the prerequisite PR.
