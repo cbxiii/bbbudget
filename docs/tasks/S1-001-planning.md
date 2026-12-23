@@ -70,6 +70,6 @@ credentials, transaction payloads or query parameters.
 Size and estimate: S, 2 estimated hours contributing to the complete deployed sprint,
 including the task's verification/review share. These task allocations total 16 hours plus
 2 hours shared contingency; do not double-count cross-task deployment/review. Actual hours unknown.
-Dependencies: Human approved this package. Existing workflow setup remains uncommitted; its human merge is required before feature work.
+Dependencies: Human approved this package and explicitly authorized publication to the public origin. Workflow setup/planning is committed and published in https://github.com/cbxiii/bbbudget/pull/1; its human merge is required before feature work.
 Handoff record: 2026-12-22 director materialized the approved brief. See `docs/plan.md`
 for current role, timestamps, checks, blockers, next handoff and approval/PR/merge evidence.
