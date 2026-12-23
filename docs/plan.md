@@ -9,6 +9,41 @@ Draft tasks remain unapproved. This adds no agent handoff and no separate planni
 issue. Publication failures are recorded explicitly; see [tracking](agents/tracking.md).
 This workflow update creates no new task issues and does not backfill historical records.
 
+## Requested issue backfill — 2026-12-22
+
+The human explicitly requested issues for each existing task, including the historical
+S1-001 planning record. Open and closed issue searches for each exact task ID found no
+matches. Creation was attempted for S1-001, S1-002, S1-003 and S1-004; GitHub rejected
+each with HTTP 403, “Resource not accessible by integration”. No issues or URLs exist
+from these attempts; no settings were changed and no alternate publication was attempted.
+
+| Task | GitHub issue publication | Owner / required resolution |
+| --- | --- | --- |
+| S1-001 | issue publication blocked; HTTP 403 | Human: grant integration Issues write access to cbxiii/bbbudget |
+| S1-002 | issue publication blocked; HTTP 403 | Human: grant integration Issues write access to cbxiii/bbbudget |
+| S1-003 | issue publication blocked; HTTP 403 | Human: grant integration Issues write access to cbxiii/bbbudget |
+| S1-004 | issue publication blocked; HTTP 403 | Human: grant integration Issues write access to cbxiii/bbbudget |
+
+Retry requested by human on 2026-12-22: fresh open/closed searches for all four task
+IDs again found no matches. Retrying S1-001 creation returned the same HTTP 403,
+“Resource not accessible by integration”. Stopped further creation attempts because the
+integration access blocker persists. No issues were created; all four publication blockers
+remain unresolved. Human must verify the connected integration has Issues write access to
+this repository before another retry.
+
+Second human-requested retry on 2026-12-22: all four exact-ID open/closed searches
+returned no matches; S1-001 creation again returned HTTP 403, “Resource not accessible
+by integration”. No further creation attempts were made in this retry. The issue
+publication blocker remains unresolved for every task; no issues were created.
+
+Third human-requested retry on 2026-12-22: fresh open/closed searches found no
+matching issues for any of the four tasks. S1-001 creation still returned HTTP 403,
+“Resource not accessible by integration”. Stopped creation attempts; no issues created.
+All four issue publication blockers remain unresolved.
+
+After access is resolved, search open and closed issues again before retrying creation.
+Task approval, implementation and dependency statuses remain as recorded below.
+
 ## Planning workflow correction — 2026-12-22
 
 The human clarified that generating plans and specs is the first phase of implementation,

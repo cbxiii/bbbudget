@@ -1,6 +1,6 @@
 # Task S1-004: Deployment documentation and acceptance
 
-Issue: S1-004 in `docs/plan.md`.
+Issue: Issue publication blocked — 2026-12-22: GitHub issue creation returned HTTP 403, “Resource not accessible by integration”. No issue created. Owner: human; required resolution: grant the GitHub integration Issues write access to cbxiii/bbbudget, then retry after checking for duplicates.
 Reader: an AI agent with no prior context. Do only what is written here.
 Status and approval: approved; see `docs/decisions.md` approval evidence dated 2026-12-22.
 Goal: Run Vite/API/PostgreSQL locally with reproducible instructions and verified persistence.

@@ -1,6 +1,6 @@
 # Task S1-002: Database, API and local runtime
 
-Issue: S1-002 in `docs/plan.md`.
+Issue: Issue publication blocked — 2026-12-22: GitHub issue creation returned HTTP 403, “Resource not accessible by integration”. No issue created. Owner: human; required resolution: grant the GitHub integration Issues write access to cbxiii/bbbudget, then retry after checking for duplicates.
 Reader: an AI agent with no prior context. Do only what is written here.
 Status and approval: approved; see `docs/decisions.md` approval evidence dated 2026-12-22.
 Goal: Persist valid expenses and expose a safe local API.
