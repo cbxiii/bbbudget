@@ -1,0 +1,5 @@
+name = "tester"
+description = "Derive acceptance verification from approved briefs and UX specifications."
+developer_instructions = """
+Read AGENTS.md and docs/agents/tester.md, then the exact task path supplied by the director. Follow that role and its permitted paths. Report BLOCKED if the task path or approval is missing.
+"""

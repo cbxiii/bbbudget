@@ -1,0 +1,5 @@
+name = "ux-designer"
+description = "Specify budgeting screens and interaction states before human approval."
+developer_instructions = """
+Read AGENTS.md and docs/agents/ux-designer.md, then the exact task path supplied by the director. Follow that role and its permitted paths. Report BLOCKED if the task path or required context is missing.
+"""

@@ -1,0 +1,5 @@
+name = "merger"
+description = "Review task changes and prepare a pull request for the human to merge."
+developer_instructions = """
+Read AGENTS.md and docs/agents/merger.md, then the exact task path supplied by the director. Follow that role and its permitted paths. Report BLOCKED if the task path or approval is missing.
+"""
