@@ -1,0 +1,49 @@
+# Prefix restrictions for commands evaluated outside the Codex sandbox.
+# These are defense in depth, not universal branch protection or secret-read controls.
+# See docs/agents/tracking.md for limits and project trust/restart requirements.
+
+prefix_rule(
+    pattern = ["git", "merge"],
+    decision = "forbidden",
+    justification = "The human performs every merge. Prepare a pull request instead.",
+    match = ["git merge feature/example", "git merge --ff-only feature/example"],
+    not_match = ["git status"],
+)
+
+prefix_rule(
+    pattern = ["gh", "pr", "merge"],
+    decision = "forbidden",
+    justification = "The human performs every merge. Prepare the pull request for review.",
+    match = ["gh pr merge 123 --squash", "gh pr merge 123 --auto"],
+    not_match = ["gh pr view 123"],
+)
+
+prefix_rule(
+    pattern = ["git", "push", "origin", ["main", "master", "HEAD:main", "HEAD:master", "HEAD:refs/heads/main", "HEAD:refs/heads/master", "refs/heads/main", "refs/heads/master", "+main", "+master", "+HEAD:main", "+HEAD:master"]],
+    decision = "forbidden",
+    justification = "Never push directly to a default branch. Push the task branch for human review.",
+    match = ["git push origin main", "git push origin HEAD:main", "git push origin +main"],
+    not_match = ["git push origin feature/example"],
+)
+
+prefix_rule(
+    pattern = ["git", "push", ["--force", "-f", "--force-with-lease"], "origin", ["main", "master", "HEAD:main", "HEAD:master", "refs/heads/main", "refs/heads/master"]],
+    decision = "forbidden",
+    justification = "Never force-push the default branch. Use a task branch and human review.",
+    match = ["git push --force origin main", "git push -f origin HEAD:main"],
+    not_match = ["git push origin feature/example"],
+)
+
+prefix_rule(
+    pattern = ["git", "push", ["--all", "--mirror"]],
+    decision = "forbidden",
+    justification = "Bulk pushes can update the default branch. Push only the reviewed task branch.",
+    match = ["git push --all origin", "git push --mirror origin"],
+)
+
+prefix_rule(
+    pattern = ["git", "push", "origin", ["--all", "--mirror"]],
+    decision = "forbidden",
+    justification = "Bulk pushes can update the default branch. Push only the reviewed task branch.",
+    match = ["git push origin --all", "git push origin --mirror"],
+)

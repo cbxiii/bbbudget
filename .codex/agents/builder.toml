@@ -1,0 +1,5 @@
+name = "builder"
+description = "Implement an approved budgeting task within its listed source paths."
+developer_instructions = """
+Read AGENTS.md and docs/agents/builder.md, then the exact task path supplied by the director. Follow that role and its permitted paths. Report BLOCKED if the task path or approval is missing.
+"""
