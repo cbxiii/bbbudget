@@ -54,11 +54,18 @@ runner; ask before adding one. Until then, tester-authored manual scenarios live
 the task briefs in `docs/tasks/`. Future automated tests belong in `tests/` after approval.
 The PR workflow runs the same check once hosted on GitHub with Actions enabled.
 
-The director drafts UX specs, task briefs and estimates, tracks local issues in
-[docs/plan.md](docs/plan.md), then waits for your approval. Workers proceed sequentially
-on each task branch: tester, builder, tester, merger. You approve and perform every merge.
-A Git origin is configured; hosted issue and PR publication permissions remain unverified.
-Local task IDs in docs/plan.md remain canonical.
+The director directly drafts UX specs, task briefs and estimates as the first phase of
+implementation, tracks planned implementation tasks in [docs/plan.md](docs/plan.md), then
+waits for your approval. Adding plans and specs to docs is not a separate feature and
+does not trigger other agents, a planning-only PR or a prerequisite planning merge.
+After creating each implementation task brief, the director directly creates its GitHub
+issue in `cbxiii/bbbudget` and links it in the brief and ledger, including for draft tasks.
+Existing issues are reused; publication failures are recorded locally. Issue creation
+does not approve implementation. This is an agent workflow rule, not an installed hook.
+After approval and authorization to implement, workers proceed sequentially on each
+implementation task branch: tester, builder, tester, merger. You approve and perform every merge.
+A Git origin is configured; issue and PR publication can still fail if access is unavailable.
+Local task IDs in docs/plan.md remain stable and are linked to their GitHub issues.
 
 [Tracking and enforcement limits](docs/agents/tracking.md) distinguish command rules
 from instructions. Secret-file read restrictions and role boundaries are instructional;

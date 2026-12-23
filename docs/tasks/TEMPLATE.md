@@ -1,6 +1,12 @@
 # Task NNN: <name>
 
-Issue: <local ID in docs/plan.md, or actual tracker link>
+Use this template for an implementation task. The director drafts its plan and specs
+as the initial phase, checks them directly and presents them for human approval. Do not
+create a separate feature task or invoke other agents solely to process those documents.
+
+Task ID: <stable local ID in docs/plan.md>
+GitHub issue: <actual #number and URL; director creates immediately after this brief,
+or records issue publication blocked with reason; check for duplicates first>
 Reader: an AI agent with no prior context. Do only what is written here.
 Status and approval: <draft; link to human approval evidence before implementation>
 Goal: <what the user can do when this is done>

@@ -1,5 +1,26 @@
 # Plan and local task ledger
 
+## GitHub task tracking — 2026-12-22
+
+The human requested a GitHub issue after each task is created. For new implementation
+tasks, the director creates or reuses an issue in `cbxiii/bbbudget` immediately after
+writing the brief, then records its returned number and URL in the brief and this ledger.
+Draft tasks remain unapproved. This adds no agent handoff and no separate planning feature
+issue. Publication failures are recorded explicitly; see [tracking](agents/tracking.md).
+This workflow update creates no new task issues and does not backfill historical records.
+
+## Planning workflow correction — 2026-12-22
+
+The human clarified that generating plans and specs is the first phase of implementation,
+not a separate feature. The director writes and checks these documents directly; no
+other agents are invoked after creating them for planning-only verification or publication.
+The earlier S1-001 handoffs below are historical and are not the workflow to repeat.
+S1-001 is a historical planning record, not an outstanding feature delivery gate; its
+planning-only PR/merge requirement and that part of S1-002's dependency are superseded.
+This does not claim a merge occurred or remove independently required workflow setup or
+feature dependencies. Implementation still requires human plan/spec approval and
+authorization; implementation handoffs and human-only merges remain in force.
+
 ## Approved sprint
 
 Goal: add an expense with a category and see this month's total. December 23–29, 2026;
